@@ -57,8 +57,7 @@ Besides, a lack of car maintenance increases fuel consumption. You can make a vi
 
 An automatic transmission counts on a complex configuration of several parts. It needs certain skills to deal with repairs. And, automatic transmission components are costlier.
 
-While manual transmission is less costly due to it’s less complex technological platform. In case you need any repair, just head towards the Service My Car. If you are also looking for the best fiat servicing and repair, then Look no further than Service My Car. With Service My Car, you get to benefit from our extensive network as your car is likely to be taken to the best [fiat repair] Manchester(https://servicemycar.com/uk/fiat-repair-manchester).
-
+While manual transmission is less costly due to it’s less complex technological platform. In case you need any repair, just head towards the Service My Car. If you are also looking for the best fiat servicing and repair, then Look no further than Service My Car. With Service My Car, you get to benefit from our extensive network as your car is likely to be taken to the best [fiat repair](https://servicemycar.com/uk/fiat-repair-manchester) manchester.
 ## A vehicle with a manual transmission is cheaper.
 
 Generally speaking, manual cars cost less to buy than automatic cars and need less maintenance. Cost is a crucial consideration when buying a car.
